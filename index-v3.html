@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Arıza Defteri - Saha Teknisyen Rehberi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f0b400">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Arıza Defteri">
+<style>
+:root{--bg:#e8eaeb;--card:#fff;--ink:#1c2226;--mute:#5d6a72;--line:#c9d0d4;--acc:#f0b400;--accInk:#1c2226;--blue:#0e5f7e;color-scheme:light;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root{--bg:#161b1e;--card:#222a2f;--ink:#eef1f2;--mute:#9aa8b0;--line:#38434a;--blue:#5cb8d9;color-scheme:dark}}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:600px;margin:0 auto;padding:22px 16px 48px}
+.hero{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--acc);border-radius:8px 16px 16px 8px;padding:22px 20px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.tag{display:inline-block;background:var(--bg);color:var(--blue);border:1px solid var(--line);font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+h1{font-size:28px;margin:0 0 8px;letter-spacing:-.02em}
+.lead{color:var(--mute);margin:0 0 18px;font-size:15.5px}
+.go-btn{display:block;width:100%;text-align:center;background:var(--acc);color:var(--accInk);text-decoration:none;font-weight:750;font-size:18px;padding:15px 20px;border-radius:12px;border:0;cursor:pointer;box-shadow:0 3px 10px rgba(240,180,0,.28)}
+.go-btn:active{transform:scale(.99)}
+h2{font-size:19px;margin:24px 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:460px){.grid{grid-template-columns:1fr}}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.fcard .ft{font-weight:700;font-size:16px;color:var(--ink);margin-bottom:4px}
+.fcard .fd{font-size:14px;color:var(--mute);margin:0}
+.note{background:var(--card);border:1px dashed var(--blue);border-radius:12px;padding:14px 16px;margin-top:18px;font-size:14.5px}
+.note strong{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="tag">SAHA TEKNİSYEN REHBERİ • PWA</span>
+    <h1>Arıza Defteri</h1>
+    <p class="lead">İnverter arıza kodları, parametre sorgulama, sürücü pin dönüşümleri, Türkiye standardında kablo kesit hesabı ve parça/şema arşivi tek ekranda.</p>
+    <a class="go-btn" href="Ariza_Defteri_v18.html">Arıza Defteri Uygulamasına Git ➔</a>
+  </div>
+
+  <h2>Sistemde Neler Var?</h2>
+  <div class="grid">
+    <div class="fcard">
+      <div class="ft">1. Arıza Kodu & PDF Arama</div>
+      <p class="fd">Kayıtlı arıza notları, PDF kılavuz içi arama, teknik terimleri koruyan çeviri ve sağa kaydırarak harici arama.</p>
+    </div>
+    <div class="fcard">
+      <div class="ft">2. Dahili SINAMICS S120 Rehberi</div>
+      <p class="fd">Sık görülen S120 hata (F) ve alarm (A) kodları, nedenleri ve kontrol adımları PDF yüklemeden hazır gelir.</p>
+    </div>
+    <div class="fcard">
+      <div class="ft">3. Sürücü Dönüşüm & Pin Bulucu</div>
+      <p class="fd">MM420, MM440, SINAMICS V20/G120/S120, Delta, Omron, Mitsubishi, Yaskawa, ABB ve Yılmaz klemens/parametre karşılıkları.</p>
+    </div>
+    <div class="fcard">
+      <div class="ft">4. Kablo Kesiti & Mesafe Hesabı</div>
+      <p class="fd">Türkiye standartlarına göre kablo tipi seçimi, mesafe/gerilim düşümü kontrolü ve amper taşıma tablosu.</p>
+    </div>
+    <div class="fcard">
+      <div class="ft">5. Ne İşe Yarıyor? Katalogları</div>
+      <p class="fd">Özel kataloglar, bağlantı şemaları, sıkıştırılmış görsel kayıtları ve internetten bilgi çekme aracı.</p>
+    </div>
+    <div class="fcard">
+      <div class="ft">6. Yedekleme & Ana Ekran</div>
+      <p class="fd">Veriler cihazda IndexedDB üzerinde saklanır; tek JSON dosyasıyla yedek alınıp ana ekrana uygulama olarak kurulabilir.</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Kullanım İpucu:</strong> Yukarıdaki <strong>Arıza Defteri Uygulamasına Git</strong> butonuna basarak uygulamayı açabilir, ardından tarayıcı menüsünden <strong>Ana ekrana ekle</strong> seçeneğiyle telefonuna kurabilirsin.
+  </div>
+</div>
+</body>
+</html>
